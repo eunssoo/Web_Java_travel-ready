@@ -1,0 +1,7 @@
+<%@ page pageEncoding="UTF-8" %>
+    </main>
+    <footer>
+        <jsp:include page="/include/footer.jsp" />
+    </footer>
+</body>
+</html>

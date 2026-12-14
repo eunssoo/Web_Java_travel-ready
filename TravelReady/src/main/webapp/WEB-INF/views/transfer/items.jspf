@@ -1,0 +1,10 @@
+<%@ page pageEncoding="UTF-8" %>
+<input type="hidden" name="csrfToken" value="<c:out value='${sessionScope.csrfToken}'/>">
+<fieldset>
+    <legend>준비물 선택</legend>
+    <c:if test="${empty items}">준비물이 없습니다.</c:if>
+    <c:forEach var="item" items="${items}">
+        <p><label><input type="checkbox" name="itemId" value="${item.checkNo}">
+            <c:out value="${item.itemName}"/></label></p>
+    </c:forEach>
+</fieldset>

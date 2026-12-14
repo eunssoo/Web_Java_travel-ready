@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+table, th, td {
+    border: 1px solid #d4e0ee;
+    border-collapse: collapse;
+    color: #555;
+}
+
+table {
+    width: 100%;
+}
+
+th, td {
+    padding: 5px;
+}
+
+table th {
+    background-color: #e6edf5;
+    color: #395a82;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f7f9fc;
+}
+
+a {
+    color: #355884;
+}
+
+a:hover {
+    text-decoration: none;
+}
